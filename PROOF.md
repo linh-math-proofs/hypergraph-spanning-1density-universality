@@ -4,7 +4,7 @@
 - **Repository:** <https://github.com/linh-math-proofs/hypergraph-spanning-1density-universality>
 - **Source problem:** arXiv:1504.02243
 - **Zenodo DOI:** <https://doi.org/10.5281/zenodo.25365181>
-- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-19-000298](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=1)
+- **Palomar Registry (Lean-verified):** [PALOMAR-2026-12-19-000298](https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000298&version=2)
 - **Canonical files:** [`RESEARCH_NOTE.pdf`](RESEARCH_NOTE.pdf) · [`RESEARCH_NOTE.tex`](RESEARCH_NOTE.tex) · [`CITATION.cff`](CITATION.cff)
 
 ---
